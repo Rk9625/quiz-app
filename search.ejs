@@ -1,0 +1,15 @@
+<link rel="stylesheet" href="/css/style.css">
+<h2>Search Questions 🔍</h2>
+
+<form method="GET" action="/search">
+  <input name="q" placeholder="Search question...">
+  <button>Search</button>
+</form>
+
+<br>
+
+<% questions.forEach(q => { %>
+  <p><%= q.question %></p>
+<% }) %>
+
+<a href="/">Home</a>
